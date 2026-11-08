@@ -24,3 +24,29 @@ Latest completed Action: success at 2026-11-08T19:41:55Z; release evidence: Degr
 - Source run: `42515046685` (attempt 1)
 - Dedupe key: `pillars-infra/network-gitops:42515046685:1`
 
+## 2026-11-08T20:24:07+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:7b7873f0-d962-11f1-8b8c-20a40d30795e:42256812005 -->
+
+Latest completed Action: success at 2026-11-06T17:18:39Z; release evidence: Degraded. Evidence: https://github.com/pillars-infra/network-gitops/actions/runs/42256812005. Inspection: https://github.com/re8ch/service-backend/actions/runs/42519772341.
+- networking-helm-among-clusters-agent-among-clusters sha256:6356bc4d04b941fc9a31cc236fd4a11c74edbb55e5f82e91c433590f26deddcd aligned health=healthy
+- networking-helm-among-clusters-hub-credential-broker sha256:60ce6f8501b07c4916ad3ac67bb78e8dbe5a6b2d12caf06ea9cc7e095c27113b aligned health=healthy
+- networking-helm-among-clusters-hub-among-clusters sha256:aa7eb3439c39946699ed465c329ee8138d1f80bb7c3c2b179e4e916445ca85b6 aligned health=healthy
+- networking-helm-among-clusters-hub-kube-system sha256:4362be13ef96d9d0962b2edcaaa7c924d16ba7173fcefcc2d2532ca8336d6240 aligned health=healthy
+- networking-helm-cilium-kube-system sha256:a51c21b2c4c7c0a38011a6d72c5ce5974c35db41a074e31bb204f4f68357112c aligned health=degraded
+- networking-helm-public-edge-manager-regional-routing sha256:7295351ee4ccf839d4bade2cc23edc2405c84e39071d8ce6b369b827567711fa aligned health=healthy
+- networking-native-cert-manager sha256:ea0e655711dcde04bae6d2f6ffd4c7e0c95b1ec2bf52b4ed58f8874816a2f5fe aligned health=healthy
+- networking-native-kube-api sha256:fde00000739eefa5fc14b8e8964a360232804c8480bfa2455ec29a43b2068daa aligned health=healthy
+- networking-native-headlamp sha256:fdb2cb76426d85c2b7d30b8d312932a167640c40407b85314f126ecef3f6ffea aligned health=healthy
+- networking-native-re8ch-secretary sha256:17b524485e42d63ae13bdda3bdd58005298a9dc13458d8a23e1eb36b222304da aligned health=healthy
+- networking-native-kube-system sha256:67d388817a564b2e20f80003b37cc5220bb56d29cc3387214c16b84eeb672e5b aligned health=degraded
+
+- Source: `pillars-infra/network-gitops`
+- State: `Degraded`
+- Action: `Observe Only`
+- Revision: `c63541243b4401435a64b053f80019ca9e1db9fb`
+- Source run: `42256812005` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:7b7873f0-d962-11f1-8b8c-20a40d30795e:42256812005`
+- Release: `435781508`
+- Kubernetes receipt: `gitops-events/release-7b7873f0-d962-11f1-8b8c-20a40d30795e`
+
