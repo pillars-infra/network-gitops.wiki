@@ -180,3 +180,28 @@ Latest completed Action: failure at 2026-11-14T23:06:51Z; release readback unava
 - Source run: `43651104834` (attempt 1)
 - Dedupe key: `pillars-infra/network-gitops:43651104834:1`
 
+## 2026-11-15T02:56:31+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:43651748416:1 -->
+
+Latest completed Action: success at 2026-11-14T23:45:25Z; release evidence: Degraded. Evidence: https://github.com/pillars-infra/network-gitops/actions/runs/43651748416. Inspection: https://github.com/re8ch/service-backend/actions/runs/43670003670.
+- networking-helm-among-clusters-hub-credential-broker sha256:60ce6f8501b07c4916ad3ac67bb78e8dbe5a6b2d12caf06ea9cc7e095c27113b healthy health=healthy
+- networking-helm-cilium-kube-system sha256:a51c21b2c4c7c0a38011a6d72c5ce5974c35db41a074e31bb204f4f68357112c healthy health=healthy
+- networking-native-re8ch-secretary sha256:17b524485e42d63ae13bdda3bdd58005298a9dc13458d8a23e1eb36b222304da healthy health=healthy
+- networking-helm-among-clusters-hub-among-clusters sha256:aa7eb3439c39946699ed465c329ee8138d1f80bb7c3c2b179e4e916445ca85b6 healthy health=healthy
+- networking-native-cert-manager sha256:ea0e655711dcde04bae6d2f6ffd4c7e0c95b1ec2bf52b4ed58f8874816a2f5fe healthy health=healthy
+- networking-helm-among-clusters-agent-among-clusters sha256:6356bc4d04b941fc9a31cc236fd4a11c74edbb55e5f82e91c433590f26deddcd healthy health=healthy
+- networking-native-kube-api sha256:fde00000739eefa5fc14b8e8964a360232804c8480bfa2455ec29a43b2068daa degraded health=degraded
+- networking-native-ops sha256:0391a2f93bd3d3d2ec15add4a1f310d0f5eddc673cc71561f8b0da69b61126b2 healthy health=healthy
+- networking-native-headlamp sha256:fdb2cb76426d85c2b7d30b8d312932a167640c40407b85314f126ecef3f6ffea healthy health=healthy
+- networking-native-kube-system sha256:3dca01940b511e7db931b7a51355cc3f85d32dd18216af099972cf19bdc68b29 healthy health=healthy
+- networking-helm-public-edge-manager-regional-routing sha256:2a773e4001255c92089c7ce7b40a1d6f83c9d21389ef11ff09de209c9732fb7a healthy health=healthy
+- networking-helm-among-clusters-hub-kube-system sha256:4362be13ef96d9d0962b2edcaaa7c924d16ba7173fcefcc2d2532ca8336d6240 healthy health=healthy
+
+- Source: `pillars-infra/network-gitops`
+- State: `Degraded`
+- Action: `Observe Only`
+- Revision: `a9bd2e8f9b8f4e5be182773b9ac4a28e2e7cc700`
+- Source run: `43651748416` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:43651748416:1`
+
