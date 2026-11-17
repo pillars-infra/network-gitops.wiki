@@ -255,3 +255,16 @@ Latest completed Action: success at 2026-11-16T11:50:37Z; release evidence: Heal
 - Source run: `43858326892` (attempt 1)
 - Dedupe key: `pillars-infra/network-gitops:43858326892:1`
 
+## 2026-11-17T19:56:29+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:44078672158:1 -->
+
+Latest completed Action: failure at 2026-11-17T12:17:25Z; release readback unavailable. Evidence: https://github.com/pillars-infra/network-gitops/actions/runs/44078672158. Inspection: https://github.com/re8ch/service-backend/actions/runs/44163840184.
+
+- Source: `pillars-infra/network-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `b04c2ae0a9455397b0d2f70ecca2f6f456c24c10`
+- Source run: `44078672158` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:44078672158:1`
+
