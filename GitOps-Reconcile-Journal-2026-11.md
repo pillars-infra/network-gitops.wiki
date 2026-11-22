@@ -448,3 +448,16 @@ Latest completed Action: failure at 2026-11-22T11:55:19Z; release readback unava
 - Source run: `45017706863` (attempt 1)
 - Dedupe key: `pillars-infra/network-gitops:45017706863:1`
 
+## 2026-11-22T19:30:28+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:45044707360:1 -->
+
+Latest completed Action: failure at 2026-11-22T17:03:40Z; release readback unavailable. Evidence: https://github.com/pillars-infra/network-gitops/actions/runs/45044707360. Inspection: https://github.com/re8ch/service-backend/actions/runs/45061046336.
+
+- Source: `pillars-infra/network-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `dcf6734dda28722aef220668f64d249ac0895d95`
+- Source run: `45044707360` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:45044707360:1`
+
