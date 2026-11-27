@@ -578,3 +578,17 @@ Latest completed Action: failure at 2026-11-26T13:19:52Z; release readback unava
 - Source run: `45822221075` (attempt 1)
 - Dedupe key: `pillars-infra/network-gitops:45822221075:1`
 
+## 2026-11-27T21:10:12+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:46048202641:1 -->
+
+Latest completed Action: cancelled at 2026-11-27T18:21:34Z; release evidence: Degraded. Evidence: https://github.com/pillars-infra/network-gitops/actions/runs/46048202641. Inspection: https://github.com/re8ch/service-backend/actions/runs/46068421246.
+- networking-helm-advanced-fabric-kube-system sha256:3384d3e2a0c8bbaaddc148193d6b7974a04c2e066c682a000c5e7fa6cfd76a64 degraded health=degraded
+
+- Source: `pillars-infra/network-gitops`
+- State: `Degraded`
+- Action: `Observe Only`
+- Revision: `c50f3e8c6921fcad568833625522185ffec54604`
+- Source run: `46048202641` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:46048202641:1`
+
