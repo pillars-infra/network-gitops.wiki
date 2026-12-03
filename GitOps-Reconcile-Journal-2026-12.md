@@ -45,3 +45,35 @@ Latest completed Action: failure at 2026-12-01T21:45:23Z; release evidence: Fail
 - Source run: `46746863296` (attempt 1)
 - Dedupe key: `pillars-infra/network-gitops:46746863296:1`
 
+## 2026-12-03T11:47:21+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:47019872140:1 -->
+
+Latest completed Action: failure at 2026-12-03T02:57:08Z; release evidence: Failed. Evidence: https://github.com/pillars-infra/network-gitops/actions/runs/47019872140. Inspection: https://github.com/re8ch/service-backend/actions/runs/47099144555.
+- networking-helm-among-clusters-hub-kube-system sha256:4870c54d9c56e4707fbdcb56389b19497d5312f48401b08f00c2028770c64fea healthy health=healthy
+- networking-helm-advanced-fabric-kube-system sha256:3384d3e2a0c8bbaaddc148193d6b7974a04c2e066c682a000c5e7fa6cfd76a64 degraded health=degraded
+- networking-helm-cilium-kube-system sha256:a51c21b2c4c7c0a38011a6d72c5ce5974c35db41a074e31bb204f4f68357112c degraded health=degraded
+- networking-native-kube-api sha256:fde00000739eefa5fc14b8e8964a360232804c8480bfa2455ec29a43b2068daa healthy health=healthy
+- networking-helm-among-clusters-hub-among-clusters sha256:b3e4ec28c29e1c7837d4b00c30bd85665eaad1f5199502a58d2ad2a627862ed2 healthy health=healthy
+- networking-native-credential-broker sha256:09663f39b84c238f1d6259802c7f3c7ec8f304c375ae2f63a83ae02f7c885e51 healthy health=healthy
+- networking-native-headlamp sha256:fdb2cb76426d85c2b7d30b8d312932a167640c40407b85314f126ecef3f6ffea healthy health=healthy
+- networking-helm-among-clusters-hub-credential-broker sha256:95eb95a4eee02e0176511754d3b0b665ebbf97f76b31bf326d778e42afb8f371 healthy health=healthy
+- networking-helm-among-clusters-agent-among-clusters sha256:3e22bf57619b4f444c7376d33910d0a90c26a67b3df283db5badc3a1349a1168 healthy health=healthy
+- networking-native-cert-manager sha256:ea0e655711dcde04bae6d2f6ffd4c7e0c95b1ec2bf52b4ed58f8874816a2f5fe healthy health=healthy
+- networking-native-regional-routing sha256:1d3f1f28879af1796254a24d7bf491f8a0dfc057bb7f725769f8e448883af7a4 healthy health=healthy
+- networking-native-among-clusters sha256:70bf527dc685f8cb0de4a63286362910665e6a0f55f4d64eaebf96d98db6b781 healthy health=healthy
+- networking-helm-public-edge-manager-regional-routing sha256:08956cc97fb01760483b37f29833765bef0c1ce4f23e231cbd80ab02b2c96d8e healthy health=healthy
+- networking-native-egress-fabric sha256:e37445547c4d9cc98f373d98ea6e3d0fe30573ffd2d04169501eaf0e285fb14b degraded health=degraded
+- networking-native-mihomo-routing sha256:c08363ace3e1caa7825df7b655cc4b293298d04f78b62b0cdfad8c4e71411d74 healthy health=healthy
+- networking-native-kube-system sha256:2b120af7d560784bb30940d0cf9b9f68df98b6edfe40e181ba433c5cd961d119 degraded health=degraded
+- networking-native-ops sha256:e36b62f0769645482bf6cd1c459a40c0b631a70c2082e22075ea6f56c000e1e1 healthy health=healthy
+- networking-native-mail-system sha256:1ca338ebf30abc366dad25cceddec0877897bb27adec75ea4aa24bbce618b0c8 healthy health=healthy
+- networking-native-re8ch-secretary sha256:17b524485e42d63ae13bdda3bdd58005298a9dc13458d8a23e1eb36b222304da healthy health=healthy
+
+- Source: `pillars-infra/network-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `91c02084d3e3f47b4b87fda307a0345c02bd01f5`
+- Source run: `47019872140` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:47019872140:1`
+
