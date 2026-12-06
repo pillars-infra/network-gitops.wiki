@@ -359,3 +359,33 @@ Latest completed Action: failure at 2026-12-06T19:36:11Z; release evidence: Fail
 - Release: `471395927`
 - Kubernetes receipt: `gitops-events/release-ed9eb1b4-f19b-11f1-8e9f-4cfbd604ac90`
 
+## 2026-12-06T20:12:11+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:9c2015e4-f196-11f1-9c05-d1d2d0bca490:47692504938 -->
+
+Latest completed Action: failure at 2026-12-06T20:11:55Z; release evidence: Failed. Evidence: https://github.com/pillars-infra/network-gitops/actions/runs/47692504938. Inspection: https://github.com/re8ch/service-backend/actions/runs/47689691930.
+- networking-native-credential-broker sha256:09663f39b84c238f1d6259802c7f3c7ec8f304c375ae2f63a83ae02f7c885e51 aligned health=healthy
+- networking-native-egress-fabric sha256:e37445547c4d9cc98f373d98ea6e3d0fe30573ffd2d04169501eaf0e285fb14b aligned health=degraded
+- networking-helm-among-clusters-hub-credential-broker sha256:95eb95a4eee02e0176511754d3b0b665ebbf97f76b31bf326d778e42afb8f371 aligned health=healthy
+- networking-helm-among-clusters-hub-kube-system sha256:4870c54d9c56e4707fbdcb56389b19497d5312f48401b08f00c2028770c64fea aligned health=healthy
+- networking-native-kube-api sha256:fde00000739eefa5fc14b8e8964a360232804c8480bfa2455ec29a43b2068daa aligned health=healthy
+- networking-native-cert-manager sha256:ea0e655711dcde04bae6d2f6ffd4c7e0c95b1ec2bf52b4ed58f8874816a2f5fe aligned health=healthy
+- networking-native-among-clusters sha256:70bf527dc685f8cb0de4a63286362910665e6a0f55f4d64eaebf96d98db6b781 aligned health=healthy
+- networking-native-headlamp sha256:fdb2cb76426d85c2b7d30b8d312932a167640c40407b85314f126ecef3f6ffea aligned health=healthy
+- networking-native-re8ch-secretary sha256:17b524485e42d63ae13bdda3bdd58005298a9dc13458d8a23e1eb36b222304da aligned health=healthy
+- networking-native-kube-system sha256:f7f671cb4ecbcf575265bf88342fb4474ec38d1a00b2f0a5ff068cc0d4277a95 aligned health=degraded
+- networking-native-mail-system sha256:1ca338ebf30abc366dad25cceddec0877897bb27adec75ea4aa24bbce618b0c8 aligned health=healthy
+- networking-native-regional-routing sha256:1d3f1f28879af1796254a24d7bf491f8a0dfc057bb7f725769f8e448883af7a4 aligned health=healthy
+- networking-native-toolhive-system sha256:1f5afe977806e5e0eb3b071c96c3450743106c414b50371bcfa18d6b972c9fee aligned health=healthy
+- networking-native-ops sha256:e36b62f0769645482bf6cd1c459a40c0b631a70c2082e22075ea6f56c000e1e1 aligned health=healthy
+- networking-native-mihomo-routing sha256:c08363ace3e1caa7825df7b655cc4b293298d04f78b62b0cdfad8c4e71411d74 aligned health=healthy
+
+- Source: `pillars-infra/network-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `377f42c399314bef82e36210bec17de19797febb`
+- Source run: `47692504938` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:9c2015e4-f196-11f1-9c05-d1d2d0bca490:47692504938`
+- Release: `471368782`
+- Kubernetes receipt: `gitops-events/release-9c2015e4-f196-11f1-9c05-d1d2d0bca490`
+
