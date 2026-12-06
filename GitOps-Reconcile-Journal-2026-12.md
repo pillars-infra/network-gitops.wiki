@@ -461,3 +461,16 @@ Latest completed Action: cancelled at 2026-12-06T21:56:12Z; release readback una
 - Release: `470448010`
 - Kubernetes receipt: `gitops-events/release-fd8e8c58-f0c3-11f1-9acc-cf2eef5f18e9`
 
+## 2026-12-06T21:57:14+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:47703545823:1 -->
+
+Latest completed Action: cancelled at 2026-12-06T21:56:12Z; release readback unavailable. Evidence: https://github.com/pillars-infra/network-gitops/actions/runs/47703545823. Inspection: https://github.com/re8ch/service-backend/actions/runs/47691977269.
+
+- Source: `pillars-infra/network-gitops`
+- State: `Unknown`
+- Action: `Observe Only`
+- Revision: `a9642777b6619639e562c87cdfe3fea52a6e0a47`
+- Source run: `47703545823` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:47703545823:1`
+
