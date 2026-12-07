@@ -660,3 +660,18 @@ Latest completed Action: success at 2026-12-07T04:17:36Z; release evidence: Degr
 - Release: `471395927`
 - Kubernetes receipt: `gitops-events/release-ed9eb1b4-f19b-11f1-8e9f-4cfbd604ac90`
 
+## 2026-12-07T04:31:41+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:9c2015e4-f196-11f1-9c05-d1d2d0bca490:47748296986 -->
+
+No completed reconcile run available. Evidence: https://github.com/re8ch/service-backend/actions/runs/47727788256. Inspection: https://github.com/re8ch/service-backend/actions/runs/47727788256.
+
+- Source: `pillars-infra/network-gitops`
+- State: `Unknown`
+- Action: `Observe Only`
+- Revision: `unavailable`
+- Source run: `unavailable` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:9c2015e4-f196-11f1-9c05-d1d2d0bca490:47748296986`
+- Release: `471368782`
+- Kubernetes receipt: `gitops-events/release-9c2015e4-f196-11f1-9c05-d1d2d0bca490`
+
