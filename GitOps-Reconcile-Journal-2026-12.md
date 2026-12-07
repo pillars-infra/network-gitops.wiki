@@ -675,3 +675,18 @@ No completed reconcile run available. Evidence: https://github.com/re8ch/service
 - Release: `471368782`
 - Kubernetes receipt: `gitops-events/release-9c2015e4-f196-11f1-9c05-d1d2d0bca490`
 
+## 2026-12-07T05:02:22+00:00 · pillars-infra/network-gitops
+
+<!-- reconcile:pillars-infra/network-gitops:008a8184-f194-11f1-8b1c-e798f512a70d:47749955727 -->
+
+No completed reconcile run available. Evidence: https://github.com/re8ch/service-backend/actions/runs/47727788256. Inspection: https://github.com/re8ch/service-backend/actions/runs/47727788256.
+
+- Source: `pillars-infra/network-gitops`
+- State: `Unknown`
+- Action: `Observe Only`
+- Revision: `unavailable`
+- Source run: `unavailable` (attempt 1)
+- Dedupe key: `pillars-infra/network-gitops:008a8184-f194-11f1-8b1c-e798f512a70d:47749955727`
+- Release: `471354379`
+- Kubernetes receipt: `gitops-events/release-008a8184-f194-11f1-8b1c-e798f512a70d`
+
