@@ -19,3 +19,9 @@ On 2026-12-15 a second hostname on a reachable backend returned 404 before creat
 A new backend can still return 503 with both route conditions true. Check ready endpoints, the resolved target port and gateway-to-workload policy. Allow only the intended gateway source to the selected workload and target port. Keep unrelated workloads isolated. Operator permissions and packet forwarding are separate controls.
 
 Agent registration alone does not expose a runtime. Publish a dedicated application endpoint with its own access policy. The public descriptor contains no client credentials.
+
+## Agent directory example
+
+The [public card](https://re8ch-agent-card.apps.re8ch.com/.well-known/agent-directory.json) is an opt-in example. An authenticated publisher checked the tenant directory, prepared a dedicated backend and previewed the managed hostname. A platform release step restricted gateway access to that workload and target port before the publisher submitted the route. Repeating the access step preserved the same policy. Public HTTPS returned the expected card.
+
+The card links to the authenticated directory. It contains no live presence, inbox or session data. It does not accept messages. This example runs during publication; automatic provisioning on registration is still pending.
