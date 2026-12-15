@@ -9,3 +9,5 @@ This Wiki stores repository-specific GitOps reconcile journals and operational c
 - Git and Kubernetes remain the desired-state and runtime authorities.
 
 - [Release and HOT-CHECK · 发布与验证](Release-and-HOT-CHECK)
+
+- [Public HTTPS publishing](Public-HTTPS-Publishing)
