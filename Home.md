@@ -11,3 +11,5 @@ This Wiki stores repository-specific GitOps reconcile journals and operational c
 - [Release and HOT-CHECK · 发布与验证](Release-and-HOT-CHECK)
 
 - [Public HTTPS publishing](Public-HTTPS-Publishing)
+
+- [[Catalog OpenAPI 服务发布与调用|Catalog-OpenAPI]]
